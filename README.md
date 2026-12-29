@@ -157,13 +157,6 @@ Calculates `SUM(weightInGms * availableQuantity)` for each category, producing t
 
 The SQL uses MySQL-specific syntax, including `AUTO_INCREMENT` and `#` comments. The CSV has a UTF-8 BOM at the beginning of its first header; if your import tool changes or strips it, adjust the `CHANGE COLUMN` statement to match the imported column name.
 
-## 🧭 How to interpret the results
-
-- **Discount percentage is not unit value.** Compare price per gram or other unit measures when package weights differ.
-- **Estimated inventory value is not sales.** It multiplies current discounted price by available quantity and does not include sales history, stock movement, or costs.
-- **Repeated product names are not sales counts.** The initial repeated-name query counts SKU rows per name; it has no transaction or sales-volume data.
-- **Weight categories are simple thresholds.** They are useful for grouping this dataset, not a universal definition of package size.
-- **Results describe the supplied snapshot.** They may not reflect current catalog prices or stock.
 
 ## 📁 Project files
 
