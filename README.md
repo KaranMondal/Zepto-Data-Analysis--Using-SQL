@@ -73,8 +73,6 @@ The statements at the beginning of [`Zepto_data_analysis.sql`](Zepto_data_analys
 7. Inspect and delete rows with an MRP of zero.
 8. Divide `mrp` and `discountedSellingPrice` by 100 to convert paise to rupees.
 
-> [!CAUTION]
-> These steps alter the imported table: they add a column, delete the zero-MRP row, and update both price columns in place. Run the script against a **fresh import of the CSV** each time. Re-running it on an already-prepared table can fail when adding the primary key and can divide the prices by 100 again.
 
 ## 💡 Analysis guide
 
