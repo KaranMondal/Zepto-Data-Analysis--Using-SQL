@@ -11,7 +11,7 @@
 
 **A hands-on SQL portfolio project** that turns product-level CSV data into practical inventory and pricing insights.
 
-[Explore the analysis](#-analysis-guide) · [Run it yourself](#-run-the-project) · [View the SQL](Zepto_data_analysis.sql)
+[Explore the KPIs](#-kpis) · [Run it yourself](#-run-the-project) · [View the SQL](Zepto_data_analysis.sql)
 
 </div>
 
@@ -21,7 +21,7 @@
 - [Workflow](#-workflow)
 - [Dataset at a glance](#-dataset-at-a-glance)
 - [Data preparation](#-data-preparation)
-- [Analysis guide](#-analysis-guide)
+- [KPIs](#-kpis)
 - [Run the project](#-run-the-project)
 - [How to interpret the results](#-how-to-interpret-the-results)
 - [Project files](#-project-files)
@@ -74,7 +74,7 @@ The statements at the beginning of [`Zepto_data_analysis.sql`](Zepto_data_analys
 8. Divide `mrp` and `discountedSellingPrice` by 100 to convert paise to rupees.
 
 
-## 💡 Analysis guide
+## 📈 KPIs
 
 The script includes eight question-led queries. Execute them after the preparation statements and use the result grids to explore the product records behind each result.
 
